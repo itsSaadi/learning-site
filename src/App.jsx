@@ -138,14 +138,228 @@ const ROADMAPS = {
   systemDesign: {
     label: "System Design",
     tagline: "Frontend & backend system design.",
-    active: false,
-    steps: [],
+    active: true,
+    steps: [
+      {
+        id: "s1",
+        title: "Foundations",
+        items: [
+          "Client-server model",
+          "How the internet works: DNS, HTTP/HTTPS, TCP/IP",
+          "APIs: REST, GraphQL, gRPC",
+          "Latency vs. bandwidth",
+        ],
+      },
+      {
+        id: "s2",
+        title: "Core Backend Building Blocks",
+        items: [
+          "Load balancers (round robin, least connections)",
+          "SQL vs. NoSQL databases",
+          "Indexing, normalization vs. denormalization",
+          "Caching (Redis, Memcached) & invalidation strategies",
+          "API design: versioning, pagination, rate limiting",
+        ],
+      },
+      {
+        id: "s3",
+        title: "Scaling Concepts",
+        items: [
+          "Vertical vs. horizontal scaling",
+          "Database replication (master-slave, master-master)",
+          "Database sharding & partitioning",
+          "CAP theorem",
+          "Consistent hashing",
+        ],
+      },
+      {
+        id: "s4",
+        title: "Communication Patterns",
+        subtitle: "Kafka, RabbitMQ, SQS",
+        items: [
+          "Message queues",
+          "Pub/Sub systems",
+          "Synchronous vs. asynchronous processing",
+          "Webhooks vs. polling",
+        ],
+      },
+      {
+        id: "s5",
+        title: "Reliability & Scale",
+        items: [
+          "Microservices vs. monolith",
+          "Service discovery",
+          "Circuit breakers, retries, timeouts",
+          "Rate limiting algorithms (token bucket, leaky bucket)",
+          "Idempotency",
+          "CDNs & edge caching",
+        ],
+      },
+      {
+        id: "s6",
+        title: "Storage Deep Dive",
+        items: [
+          "SQL internals: transactions, ACID, isolation levels",
+          "NoSQL types: document, key-value, wide-column, graph",
+          "Object storage (S3-like) for files/blobs",
+          "Search systems (Elasticsearch)",
+        ],
+      },
+      {
+        id: "s7",
+        title: "Frontend Architecture",
+        items: [
+          "Component architecture & composition",
+          "State management: local vs. global",
+          "Rendering strategies: CSR, SSR, SSG, ISR",
+        ],
+      },
+      {
+        id: "s8",
+        title: "Frontend Performance",
+        items: [
+          "Bundle size optimization, code splitting, lazy loading",
+          "Caching: browser cache, service workers",
+          "Critical rendering path & Core Web Vitals (LCP, FID, CLS)",
+          "List virtualization",
+        ],
+      },
+      {
+        id: "s9",
+        title: "Frontend Architecture Patterns",
+        items: [
+          "Micro-frontends",
+          "Design systems & component libraries",
+          "Monorepo vs. polyrepo",
+          "Data fetching & caching (React Query, SWR)",
+          "Auth flows: JWT, OAuth, sessions",
+        ],
+      },
+      {
+        id: "s10",
+        title: "Practice: Design Real Systems",
+        items: [
+          "Backend: URL shortener, rate limiter, Twitter feed, Uber, WhatsApp",
+          "Frontend: news feed, autocomplete, chat UI, infinite scroll",
+          "Use a framework: requirements → estimation → high-level design → deep dive → bottlenecks",
+        ],
+      },
+    ],
   },
   aiEngineering: {
     label: "AI Engineering",
     tagline: "Applied AI & LLM engineering.",
-    active: false,
-    steps: [],
+    active: true,
+    steps: [
+      {
+        id: "s1",
+        title: "Foundations",
+        items: [
+          "Python fundamentals & data structures",
+          "Linear algebra, probability & stats basics",
+          "How neural networks work (high level)",
+          "Tokens, embeddings & vector representations",
+        ],
+      },
+      {
+        id: "s2",
+        title: "LLM Fundamentals",
+        items: [
+          "Transformer architecture (attention, at a conceptual level)",
+          "Pretraining vs. fine-tuning vs. inference",
+          "Context windows & tokenization",
+          "Model families: GPT, Claude, Llama, Gemini",
+          "Understanding model limitations & hallucination",
+        ],
+      },
+      {
+        id: "s3",
+        title: "Prompt Engineering",
+        items: [
+          "Zero-shot, few-shot & chain-of-thought prompting",
+          "System prompts vs. user prompts",
+          "Structured outputs (JSON mode, XML tags)",
+          "Prompt versioning & testing",
+        ],
+      },
+      {
+        id: "s4",
+        title: "Working with LLM APIs",
+        subtitle: "OpenAI, Anthropic, Google APIs",
+        items: [
+          "API basics: messages, roles, streaming",
+          "Function calling / tool use",
+          "Handling rate limits, retries & errors",
+          "Cost & token usage optimization",
+        ],
+      },
+      {
+        id: "s5",
+        title: "Retrieval-Augmented Generation (RAG)",
+        items: [
+          "Embeddings & vector databases (Pinecone, Chroma, Weaviate)",
+          "Chunking strategies",
+          "Semantic search & similarity",
+          "Building a basic RAG pipeline",
+          "Evaluating retrieval quality",
+        ],
+      },
+      {
+        id: "s6",
+        title: "Agents & Tool Use",
+        items: [
+          "Agent loops: plan, act, observe",
+          "Tool/function calling design",
+          "Multi-step reasoning & task decomposition",
+          "Frameworks: LangChain, LlamaIndex, CrewAI",
+          "Multi-agent orchestration",
+        ],
+      },
+      {
+        id: "s7",
+        title: "Fine-Tuning & Customization",
+        items: [
+          "When to fine-tune vs. prompt vs. RAG",
+          "Supervised fine-tuning (SFT)",
+          "LoRA & parameter-efficient fine-tuning",
+          "Dataset preparation & curation",
+          "RLHF / preference tuning (conceptual)",
+        ],
+      },
+      {
+        id: "s8",
+        title: "Evaluation & Testing",
+        items: [
+          "Building eval datasets",
+          "Automated evals (LLM-as-judge)",
+          "Human-in-the-loop evaluation",
+          "Regression testing prompts & models",
+          "Benchmarking (accuracy, latency, cost)",
+        ],
+      },
+      {
+        id: "s9",
+        title: "Production & MLOps for LLMs",
+        items: [
+          "Observability & tracing (LangSmith, Langfuse)",
+          "Caching & latency optimization",
+          "Guardrails & content moderation",
+          "Prompt injection & security risks",
+          "Versioning models, prompts & pipelines",
+        ],
+      },
+      {
+        id: "s10",
+        title: "Practice: Build Real Projects",
+        items: [
+          "RAG-based Q&A over a document set",
+          "AI coding assistant / agent with tool use",
+          "Chatbot with memory & context management",
+          "Multi-agent workflow automation",
+          "Deploy an LLM app end-to-end (API + frontend)",
+        ],
+      },
+    ],
   },
 };
 
@@ -257,9 +471,7 @@ export default function App() {
 
   const toggleTask = useCallback((id) => {
     setTasks((prev) => {
-      const next = prev.map((t) =>
-        t.id === id ? { ...t, done: !t.done } : t
-      );
+      const next = prev.map((t) => (t.id === id ? { ...t, done: !t.done } : t));
       saveKey("checklist", next);
       return next;
     });
@@ -273,11 +485,10 @@ export default function App() {
     });
   }, []);
 
-  const stats = useMemo(() => computeStats(progress, notes, tasks), [
-    progress,
-    notes,
-    tasks,
-  ]);
+  const stats = useMemo(
+    () => computeStats(progress, notes, tasks),
+    [progress, notes, tasks],
+  );
 
   const navItems = [
     { id: "dashboard", label: "Dashboard", icon: LayoutDashboard },
@@ -287,8 +498,7 @@ export default function App() {
   ];
 
   return (
-    <div className="min-h-screen montserrat w-full bg-slate-950 text-slate-100 flex">      
-
+    <div className="min-h-screen montserrat w-full bg-slate-950 text-slate-100 flex">
       {/* Mobile top bar */}
       <div className="md:hidden montserrat fixed top-0 left-0 right-0 h-14 bg-slate-950/95 backdrop-blur border-b border-slate-800 flex items-center justify-between px-4 z-30">
         <div className="flex items-center gap-2">
@@ -300,7 +510,11 @@ export default function App() {
           className="p-2 rounded-lg text-slate-300 hover:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-400"
           aria-label="Toggle navigation"
         >
-          {mobileNavOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+          {mobileNavOpen ? (
+            <X className="w-5 h-5" />
+          ) : (
+            <Menu className="w-5 h-5" />
+          )}
         </button>
       </div>
 
@@ -355,7 +569,9 @@ export default function App() {
       <main className="flex-1 min-w-0 pt-14 md:pt-0">
         <div className="max-w-5xl mx-auto px-5 sm:px-8 py-8 md:py-10">
           {!ready ? (
-            <div className="text-slate-500 font-body text-sm">Loading your workspace…</div>
+            <div className="text-slate-500 font-body text-sm">
+              Loading your workspace…
+            </div>
           ) : (
             <>
               {view === "dashboard" && (
@@ -495,9 +711,7 @@ function Dashboard({ stats, setView }) {
             label="Current stage"
             value={stats.currentStep ? stats.currentStep.title : "All clear"}
             hint={
-              stats.currentStep
-                ? "next up in DevOps"
-                : "every stage complete"
+              stats.currentStep ? "next up in DevOps" : "every stage complete"
             }
             onClick={() => setView("roadmap")}
           />
@@ -537,9 +751,13 @@ function Dashboard({ stats, setView }) {
           </div>
           <div className="flex items-center gap-1.5 flex-wrap">
             {ROADMAPS.devops.steps.map((step, i) => {
-              const isCurrent = stats.currentStep && stats.currentStep.id === step.id;
+              const isCurrent =
+                stats.currentStep && stats.currentStep.id === step.id;
               const isPast = stats.currentStep
-                ? i < ROADMAPS.devops.steps.findIndex((s) => s.id === stats.currentStep.id)
+                ? i <
+                  ROADMAPS.devops.steps.findIndex(
+                    (s) => s.id === stats.currentStep.id,
+                  )
                 : true;
               return (
                 <div
@@ -548,8 +766,8 @@ function Dashboard({ stats, setView }) {
                     isPast
                       ? "bg-emerald-400"
                       : isCurrent
-                      ? "bg-amber-400"
-                      : "bg-slate-800"
+                        ? "bg-amber-400"
+                        : "bg-slate-800"
                   }`}
                   title={step.title}
                 />
@@ -623,7 +841,8 @@ function RoadmapView({ progress, toggleItem }) {
             {roadmap.label} roadmap hasn't been added yet
           </p>
           <p className="text-sm text-slate-500 font-body">
-            {roadmap.tagline} Come back and drop the stages in when you're ready to map it out.
+            {roadmap.tagline} Come back and drop the stages in when you're ready
+            to map it out.
           </p>
         </div>
       ) : (
@@ -632,7 +851,8 @@ function RoadmapView({ progress, toggleItem }) {
           <div className="absolute left-[19px] top-6 bottom-6 w-px bg-slate-800" />
           <div className="space-y-3">
             {roadmap.steps.map((step, index) => {
-              const stepProg = (progress[category] && progress[category][step.id]) || [];
+              const stepProg =
+                (progress[category] && progress[category][step.id]) || [];
               const doneCount = step.items.filter((_, i) => stepProg[i]).length;
               const total = step.items.length;
               const isComplete = doneCount === total;
@@ -675,11 +895,15 @@ function RoadmapView({ progress, toggleItem }) {
                               isComplete
                                 ? "bg-emerald-400/10 text-emerald-300"
                                 : isStarted
-                                ? "bg-amber-400/10 text-amber-300"
-                                : "bg-slate-800 text-slate-500"
+                                  ? "bg-amber-400/10 text-amber-300"
+                                  : "bg-slate-800 text-slate-500"
                             }`}
                           >
-                            {isComplete ? "done" : isStarted ? "running" : "queued"}
+                            {isComplete
+                              ? "done"
+                              : isStarted
+                                ? "running"
+                                : "queued"}
                           </span>
                         </div>
                         <h3 className="font-display font-semibold text-slate-100 mt-1">
@@ -722,11 +946,15 @@ function RoadmapView({ progress, toggleItem }) {
                                       : "border-slate-700 group-hover:border-slate-500"
                                   }`}
                               >
-                                {checked && <Check className="w-3.5 h-3.5 text-slate-950" />}
+                                {checked && (
+                                  <Check className="w-3.5 h-3.5 text-slate-950" />
+                                )}
                               </button>
                               <span
                                 className={`text-sm font-body leading-snug ${
-                                  checked ? "text-slate-500 line-through" : "text-slate-300"
+                                  checked
+                                    ? "text-slate-500 line-through"
+                                    : "text-slate-300"
                                 }`}
                               >
                                 {item}
@@ -966,7 +1194,7 @@ function ChecklistView({ tasks, addTask, toggleTask, deleteTask }) {
   };
 
   const filtered = tasks.filter((t) =>
-    filter === "all" ? true : filter === "active" ? !t.done : t.done
+    filter === "all" ? true : filter === "active" ? !t.done : t.done,
   );
 
   const pending = tasks.filter((t) => !t.done).length;
